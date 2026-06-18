@@ -1,0 +1,24 @@
+# Environment & credentials — NEVER commit
+.env
+.env.*
+
+# Database config backup
+config/database.php.bak
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
+
+# Composer
+vendor/
+
+# Temp/uploads
+uploads/tmp/
